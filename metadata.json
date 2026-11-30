@@ -1,0 +1,6 @@
+{
+  "name": "NOCS - Neural Optic Cloning System",
+  "description": "An elite-tier computer vision tool for reverse prompt engineering and visual analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
